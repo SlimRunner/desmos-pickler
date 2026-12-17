@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        DesmosPickler
 // @namespace   slidav.Desmos
-// @version     1.2.5
+// @version     1.2.6
 // @author      SlimRunner (David Flores)
 // @description Serializes a Desmos graph into a PNG image
 // @grant       none
@@ -81,6 +81,7 @@
 					transition: opacity 0.1s ease-out;
 					
 					padding: 0px;
+					z-index: 2;
 				}
 				
 				.dpk-sli-menu-button {
